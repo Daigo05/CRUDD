@@ -1,0 +1,134 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #f4f7f8;
+  color: #333;
+}
+
+h2 {
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #333;
+  margin-top: 20px;
+}
+
+.form-container {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr 1fr 1fr auto; /* checkbox + 4 fields + add button */
+  gap: 10px;
+  align-items: center;
+}
+
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group input[type="number"] {
+  margin: 5px 0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.row-checkbox {
+  margin: 0;
+  justify-self: center;
+  align-self: center;
+}
+
+.add-one {
+  white-space: nowrap;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Keep buttons aligned with inputs inside row-actions */
+.row-actions .btn {
+  margin: 0; /* override global .btn margin */
+}
+
+/* Ensure all direct children in input-group don't add unexpected outer margins */
+.input-group > * {
+  align-self: center;
+}
+
+.btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+.btn.delete {
+  background-color: #dc3545;
+}
+
+.btn.delete:hover {
+  background-color: #a71d2a;
+}
+
+.btn.edit {
+  background-color: #28a745;
+}
+
+.btn.edit:hover {
+  background-color: #1e7e34;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.action-buttons {
+  text-align: right;
+  margin-top: 15px;
+}
+
